@@ -31,6 +31,14 @@ cost-per-kept-meeting sources.csv
 
 The package installs the `cost-per-kept-meeting` command; from a clone, `python3 cost_per_kept_meeting.py` works the same way.
 
+## Use via MCP (Claude, Cursor…)
+
+This tool is also available locally to MCP-compatible AI assistants via [`kanibal-tools-mcp`](https://github.com/kanibal-studio/kanibal-tools-mcp) (`rank_lead_sources_by_kept_meeting`):
+
+```sh
+claude mcp add kanibal-tools -- uvx kanibal-tools-mcp
+```
+
 ## Quick start
 
 ```sh
@@ -150,6 +158,14 @@ cost-per-kept-meeting sources.csv
 
 Le paquet installe la commande `cost-per-kept-meeting` ; depuis un clone, `python3 cost_per_kept_meeting.py` fonctionne de la même façon.
 
+## Utiliser via MCP (Claude, Cursor…)
+
+Cet outil est également disponible localement dans les assistants IA compatibles MCP via [`kanibal-tools-mcp`](https://github.com/kanibal-studio/kanibal-tools-mcp) (`rank_lead_sources_by_kept_meeting`) :
+
+```sh
+claude mcp add kanibal-tools -- uvx kanibal-tools-mcp
+```
+
 ## Démarrage rapide
 
 ```sh
@@ -236,6 +252,7 @@ Le JSON et le CSV portent les mêmes chiffres avec des clés anglaises fixes et 
 Created by ALTA VISTA360, S.L.U. (`kanibal-studio`).
 
 - [Altavista360](https://altavista360.com/)
+- [Altavista360 — Open-source tools](https://altavista360.com/outils/)
 - [Altavista Conseil](https://altavista-conseil.com/)
 - [Kanibal Studio](https://infos.kanibal-studio.com/)
 
