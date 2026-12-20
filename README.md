@@ -254,6 +254,5 @@ Created by ALTA VISTA360, S.L.U. (`kanibal-studio`).
 - [Altavista360](https://altavista360.com/)
 - [Altavista360 — Open-source tools](https://altavista360.com/outils/)
 - [Altavista Conseil](https://altavista-conseil.com/)
-- [Kanibal Studio](https://infos.kanibal-studio.com/)
 
 Licensed under the [MIT License](LICENSE).
